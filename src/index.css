@@ -122,9 +122,16 @@
     @apply border-border outline-ring/50;
     }
   body {
-    @apply bg-background text-foreground;
+    @apply min-h-screen bg-background text-foreground antialiased;
+    background-image:
+      radial-gradient(circle at top, rgb(34 211 238 / 0.08), transparent 36%),
+      radial-gradient(circle at bottom right, rgb(15 23 42 / 0.34), transparent 30%);
     }
   html {
     @apply font-sans;
     }
+  ::selection {
+    background: rgb(34 211 238 / 0.22);
+    color: white;
+  }
 }
